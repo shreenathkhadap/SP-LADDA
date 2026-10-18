@@ -1,0 +1,57 @@
+----------------------PHP project -----------------------------------
+
+1. Counselling System (PHP Project) 
+• Developed a web-based counselling system to assist students in college selection based on their academic performance and 
+preferences. 
+• Implemented user and vendor registration for managing students and colleges. 
+• Captured student details, including marks, preferences, and choices, to generate a personalized college recommendation list. 
+• Admin panel allows modification of college preferences and ranking to accommodate student requirements. 
+• Designed an interactive interface for seamless student and vendor interactions. 
+
+
+
+2.Job Portal System (PHP Project) 
+• Developed a web-based job portal to connect employers and job seekers efficiently. 
+• Implemented user registration and login for job seekers and employers. 
+• Employers can post job openings with details like designation, skills required, and location. 
+• Job seekers can apply for jobs, upload resumes, and track application status. 
+• Built an admin panel to manage users, jobs, and applications.
+
+
+
+
+
+
+
+--------------------------------python at innotek------------------------------
+
+   Experince.
+1.NNOTEK PVT LTD     
+Web Developer Intern                                                                                                                                                                          
+Pune, India 
+June 2023 – Dec 2023 
+• Developed a data-driven MIS (Management Information System) module for a logistics management project, leveraging data science 
+techniques to analyze and visualize key metrics, improving operational efficiency. 
+• Designed and implemented backend systems to fetch, clean, and process raw data, transforming it into meaningful insights. 
+• Collaborated on an industrial project alongside a team, utilizing technologies such as MySQL, Firebase, Django, and JavaScript. 
+
+
+
+----Project-----------------------------------------------------------
+Backend Developer (Python/Django) – Logistics Management System
+Designed and implemented backend features using Python (Django) to support a real-time logistics management platform.
+Built a data-driven MIS module to analyze and visualize logistics KPIs, applying Pandas and NumPy for data cleaning, processing, and insights.
+Developed and optimized SQL queries and integrated MySQL + Firebase for scalable and reliable data management.
+Collaborated with a cross-functional team to deliver new features and ensure seamless integration with JavaScript-based frontends.
+Maintained well-documented, reusable, and testable code, assisting in debugging to enhance system performance.
+Used Git/GitHub for version control, ensuring smooth collaboration and code management.
+
+
+--------------------------------python project ------------------------------
+
+PDF2AudioBook System | Pytessract, GTTS, Streamlit 
+• Developed a Python-based solution to convert PDFs into audiobooks, enhancing accessibility for users. 
+• Leveraged Pytesseract to extract text from scanned PDFs, handling diverse document types with varying font sizes and layouts. 
+• Optimized the pipeline for large documents, reducing processing time by 30% through efficient text extraction and conversion 
+algorithms. 
+• Implemented the Google Text-to-Speech (GTTS) API to convert extracted text into high-quality audio files in MP3 format.
