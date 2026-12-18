@@ -1,0 +1,77 @@
+SP-LADDA WORKTREE CHANGE NOTES
+Updated: 2026-12-18
+
+Scope
+-----
+This file summarizes the changes currently present in the working tree when
+these notes were written. It includes existing edits as well as recent page
+updates; it is not a commit history and does not identify who made each edit.
+Update this file when making future notable changes.
+
+Website navigation
+------------------
+- Replaced the single Team navigation link with a dropdown containing links
+  to the team section and the Star Students page.
+- Applied the dropdown to Contact.php, KiranShah.php, Login.php, admin.php,
+  gallery.php, assets/AllNews.php, assets/GstNews.php, and both shared navbar
+  files under includes/.
+- The news pages use parent-relative paths for the new links.
+
+Star Students page
+------------------
+- Added ourstars.php, a responsive page that presents the Star Students list
+  as cards and uses the shared navbar and footer.
+
+Home page and profile imagery
+-----------------------------
+- Updated the Government Audit service card in index.php to use a new SVG
+  icon and center the card at wider viewport sizes.
+- Replaced three partner-image placeholders on the home page with image files:
+  assets/img/testimonials/CAAyush Dargad.jpeg
+  assets/img/testimonials/CAPOOJA PIMPALWADKAR.jpeg
+  assets/img/testimonials/CAVinod Borade.jpeg
+
+Office locations
+----------------
+- Updated the Baner and Mumbai address text in Contact.php.
+- Added location details for Kharadi, Solapur, and Kopargaon.
+
+Careers contact panel
+---------------------
+- Moved the CA contact phone numbers into the phone section, made them
+  clickable, and removed the incorrectly nested paragraphs from the email
+  section.
+- Adjusted the multi-line contact rows and removed an empty layout block.
+
+Admin page
+----------
+- Replaced the header image with the existing full logo asset
+  (assets/img/logo.jpg), standardized the brand text, and added responsive
+  sizing for smaller screens.
+- Restyled the upload reminder as a highlighted guidance card, added a short
+  reminder to check the file and category, and made Manage Gallery a prominent
+  action link.
+- The Team dropdown is also present in the admin navigation.
+
+Files in the current worktree
+-----------------------------
+Modified:
+  Careers.php
+  Contact.php
+  KiranShah.php
+  Login.php
+  admin.php
+  assets/AllNews.php
+  assets/GstNews.php
+  gallery.php
+  includes/navbar-with-updates.php
+  includes/navbar.php
+  index.php
+
+Added:
+  CHANGES.txt
+  ourstars.php
+  servicesIcon/government-audit.svg
+  assets/img/testimonials/CAAyush Dargad.jpeg
+  assets/img/testimonials/CAPOOJA PIMPALWADKAR.jpeg
+  assets/img/testimonials/CAVinod Borade.jpeg

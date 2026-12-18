@@ -99,7 +99,16 @@
                         </ul>
                     </li>
 
-                    <li><a class="scrollto" href="./#team">Team</a></li>
+                    <li class="dropdown">
+                        <a href="#">
+                            <span>Team</span>
+                            <i class="bi bi-chevron-down"></i>
+                        </a>
+                        <ul>
+                            <li><a class="scrollto" href="index.php#team">Our Team</a></li>
+                            <li><a href="ourstars.php">Our Proud - Star Students</a></li>
+                        </ul>
+                    </li>
                     <li><a class="scrollto" href="./Contact.php">Contact us</a></li>
                     <li><a class="scrollto" href="Careers.php">Careers</a></li>
                     <li><a class="scrollto" href="NewsLetter.php">Updates</a></li>

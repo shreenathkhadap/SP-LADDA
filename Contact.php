@@ -219,8 +219,15 @@
                         </ul>
                     </li>
 
-                    <li>
-                        <a class="scrollto" href="./#team">Team</a>
+                    <li class="dropdown">
+                        <a href="#">
+                            <span>Team</span>
+                            <i class="bi bi-chevron-down"></i>
+                        </a>
+                        <ul>
+                            <li><a class="scrollto" href="index.php#team">Our Team</a></li>
+                            <li><a href="ourstars.php">Our Proud - Star Students</a></li>
+                        </ul>
                     </li>
 
                     <li>
@@ -425,7 +432,7 @@
                                 <div class="card-body text-center">
                                     <i class="bi bi-geo-alt fs-2 text-primary"></i>
                                     <h5 class="card-title fw-bold text-dark mt-2">Baner</h5>
-                                    <p class="card-text text-muted small">Row House no.7, Samruddhi Row Houses,<br>Kalamkar Park Road, Opp Park Marina Society,<br>Balewadi Phata, Baner, Pune, 411045</p>
+                                    <p class="card-text text-muted small">S.No. 136/2, Balewadi Phata, Kalamkar Park,<br>1, Samruddhi Building, Baner,<br>Pune, Maharashtra, India - 411045</p>
                                     <a href="https://www.google.com/maps?q=18.5640253,73.7844823" target="_blank" class="btn btn-outline-primary btn-sm rounded-pill px-3">View Map</a>
                                 </div>
                             </div>
@@ -437,7 +444,7 @@
                                 <div class="card-body text-center">
                                     <i class="bi bi-geo-alt fs-2 text-primary"></i>
                                     <h5 class="card-title fw-bold text-dark mt-2">Mumbai</h5>
-                                    <p class="card-text text-muted small">C/o Mrs. Aarti Vishal Rathi, Gala No.230,<br>Blue Rose Industrial Estate, Near Metro Mall,<br>Borivali East, Mumbai, 400006</p>
+                                    <p class="card-text text-muted small">C/o Mrs. Aarti Vishal Rathi,<br>Gala No. 230, Blue Rose Industrial Estate, Near Metro Mall,<br>Bariwali East, Mumbai,<br>Maharashtra, India - 400066</p>
                                     <p class="card-text text-muted small mb-3">
                                         <i class="bi bi-telephone me-1"></i>
                                         CA Vishal Rathi: <a href="tel:9923888104">9923888104</a>
@@ -453,7 +460,8 @@
                                 <div class="card-body text-center">
                                     <i class="bi bi-geo-alt fs-2 text-primary"></i>
                                     <h5 class="card-title fw-bold text-dark mt-2">Kharadi</h5>
-                                    <p class="card-text text-muted small">Address and contact details coming soon.</p>
+                                    <p class="card-text text-muted small">CA Vinod Kalyanrao Borade</p>
+                                    <p class="card-text text-muted small">Office No. 20, 4th Floor, The Space, Grant Road,<br>Near EON Free Zone,<br>Pune, Maharashtra, India - 411014</p>
                                 </div>
                             </div>
                         </div>
@@ -464,7 +472,8 @@
                                 <div class="card-body text-center">
                                     <i class="bi bi-geo-alt fs-2 text-primary"></i>
                                     <h5 class="card-title fw-bold text-dark mt-2">Solapur</h5>
-                                    <p class="card-text text-muted small">Address and contact details coming soon.</p>
+                                    <p class="card-text text-muted small">CA Ayush Dargad</p>
+                                    <p class="card-text text-muted small">Mahesh Housing Society,<br>Samrat Chowk, Budhwar Peth,<br>Solapur, Maharashtra, India - 413002</p>
                                 </div>
                             </div>
                         </div>
@@ -475,7 +484,8 @@
                                 <div class="card-body text-center">
                                     <i class="bi bi-geo-alt fs-2 text-primary"></i>
                                     <h5 class="card-title fw-bold text-dark mt-2">Kopargaon</h5>
-                                    <p class="card-text text-muted small">Address and contact details coming soon.</p>
+                                    <p class="card-text text-muted small">CA Pooja Pimpalwadkar</p>
+                                    <p class="card-text text-muted small">Plot No. 2041, Murlidham, Subhadranagar,<br>Near Shree Swami Samarth Temple,<br>Kopargaon, Maharashtra, India - 423601</p>
                                 </div>
                             </div>
                         </div>

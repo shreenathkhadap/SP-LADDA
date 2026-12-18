@@ -428,20 +428,24 @@
                         </p>
                       </div>
                     </div>
-                    <div class="dbox w-100 d-flex align-items-center">
+                    <div class="dbox w-100 d-flex align-items-start">
                       <div
                         class="icon d-flex align-items-center justify-content-center">
                         <span class="fa fa-phone"></span>
                       </div>
                       <div class="text pl-3">
                         <p>
-                          <span>Phone:</span>
+                          <span>Phone:</span><br>
                           <a href="tel:9175127705">9175127705</a><br>
-                          <a href="tel:02024244200">020-24244200</a>
+                          <a href="tel:02024244200">020-24244200</a><br>
+                          <span>CA Sameer:</span>
+                          <a href="tel:9850838461">9850838461</a><br>
+                          <span>CA Vishal Rathi:</span>
+                          <a href="tel:9923888104">9923888104</a>
                         </p>
                       </div>
                     </div>
-                    <div class="dbox w-100 d-flex align-items-center">
+                    <div class="dbox w-100 d-flex align-items-start">
                       <div
                         class="icon d-flex align-items-center justify-content-center">
                         <span class="fa fa-paper-plane"></span>
@@ -451,18 +455,9 @@
                           <span>Email:</span>
                           <a href="mailto:admin@spladda.com">admin@spladda.com</a><br>
                           <a href="mailto:partners@spladda.com">partners@spladda.com</a>
-          <p class="mb-1">
-            <i class="bx bx-phone text-primary me-2"></i>
-            <span class="text-muted">CA Sameer: 9850838461</span>
-          </p>
-          <p class="mb-3">
-            <i class="bx bx-phone text-primary me-2"></i>
-            <span class="text-muted">CA Vishal Rathi: 9923888104</span>
-          </p>
                         </p>
                       </div>
                     </div>
-                    <div class="dbox w-100 d-flex align-items-center"></div>
                   </div>
                 </div>
               </div>

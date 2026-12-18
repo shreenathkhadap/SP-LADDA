@@ -154,6 +154,12 @@
       cursor: pointer;
     }
 
+    @media (min-width: 768px) {
+      .service-card-centered {
+        grid-column: 2;
+      }
+    }
+
     .service-card:hover {
       transform: translateY(-6px);
       box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.12);
@@ -483,8 +489,8 @@
           </p>
         </div>
 
-        <div class="service-card" data-aos="zoom-in" data-aos-delay="400">
-          <img src="expIcons/government_audit.jpg" alt="Government Audit" />
+        <div class="service-card service-card-centered" data-aos="zoom-in" data-aos-delay="400">
+          <img src="servicesIcon/government-audit.svg" alt="Government Audit icon" />
           <h4><a href="ServiceDetails.php#GovernmentAudit">Government Audit</a></h4>
           <p>
             Independent audit and assurance support for government departments,
@@ -1122,7 +1128,7 @@
           <div class="col-lg-4 col-md-6 col-sm-12 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="300">
             <div class="member">
               <div class="member-img">
-                <div class="partner-image-placeholder">Partner image<br>coming soon</div>
+                <img src="assets/img/testimonials/CAAyush%20Dargad.jpeg" class="img-fluid" alt="CA Ayush Dargad" />
               </div>
               <div class="member-info">
                 <h4>CA Ayush Dargad</h4>
@@ -1151,7 +1157,7 @@
           <div class="col-lg-4 col-md-6 col-sm-12 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="200">
             <div class="member">
               <div class="member-img">
-                <div class="partner-image-placeholder">Partner image<br>coming soon</div>
+                <img src="assets/img/testimonials/CAVinod%20Borade.jpeg" class="img-fluid" alt="CA Vinod Borade" />
               </div>
               <div class="member-info">
                 <h4>CA Vinod Borade</h4>
@@ -1163,7 +1169,7 @@
           <div class="col-lg-4 col-md-6 col-sm-12 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="250">
             <div class="member">
               <div class="member-img">
-                <div class="partner-image-placeholder">Partner image<br>coming soon</div>
+                <img src="assets/img/testimonials/CAPOOJA%20PIMPALWADKAR.jpeg" class="img-fluid" alt="CA Pooja Pimpalwadkar" />
               </div>
               <div class="member-info">
                 <h4>CA Pooja Pimpalwadkar</h4>

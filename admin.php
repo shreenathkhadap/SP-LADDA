@@ -67,6 +67,113 @@ $isAdmin = !empty($_SESSION['username']);
         #navbar .dropdown.dropdown-active>ul {
             display: block;
         }
+
+        #header .logo {
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        #header .brand-logo {
+            width: 52px;
+            height: 52px;
+            flex: 0 0 auto;
+            object-fit: contain;
+        }
+
+        #header .logo-text h1 {
+            margin: 0;
+            color: #145886;
+            font-size: 18px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        #header .logo-text p {
+            margin: 3px 0 0;
+            color: #557184;
+            font-size: 13px;
+            line-height: 1.2;
+        }
+
+        .admin-guidance {
+            height: 100%;
+            border-radius: 12px;
+            background: #124265;
+            color: #fff;
+            box-shadow: 0 12px 30px rgba(18, 66, 101, 0.16);
+        }
+
+        .admin-guidance h3 {
+            margin: 0 0 20px;
+            color: #fff;
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        .upload-reminder {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            margin-bottom: 18px;
+            padding: 16px;
+            border-left: 4px solid #ffc107;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .upload-reminder .bi {
+            color: #ffc107;
+            font-size: 22px;
+        }
+
+        .upload-reminder strong {
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .upload-reminder p {
+            margin: 0;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 14px;
+        }
+
+        .manage-gallery-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 16px;
+            border-radius: 8px;
+            background: #fff;
+            color: #124265;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .manage-gallery-link:hover {
+            transform: translateY(-1px);
+            background: #eef7fc;
+            color: #124265;
+        }
+
+        @media (max-width: 575.98px) {
+            #header .logo {
+                gap: 8px;
+            }
+
+            #header .brand-logo {
+                width: 42px;
+                height: 42px;
+            }
+
+            #header .logo-text h1 {
+                font-size: 14px;
+            }
+
+            #header .logo-text p {
+                font-size: 11px;
+            }
+        }
     </style>
 </head>
 
@@ -77,16 +184,15 @@ $isAdmin = !empty($_SESSION['username']);
 
             <!-- Logo + Text -->
             <a href="index.php" class="d-flex align-items-center logo">
-                <img src="assets/img/download.png"
-                    alt="Logo"
-                    class="img-fluid"
-                    style="height:60px; margin-right:10px;">
+                <img src="assets/img/logo.jpg"
+                    alt="S.P. Ladda & Associates logo"
+                    class="brand-logo">
 
                 <div class="logo-text">
-                    <h1 style="margin:0; font-size:18px; color:#003366; font-weight:600;">
+                    <h1>
                         S.P. LADDA & ASSOCIATES
                     </h1>
-                    <p style="margin:0; font-size:15px; color:green; font-weight:500;">
+                    <p>
                         Chartered Accountants
                     </p>
                 </div>
@@ -148,8 +254,15 @@ $isAdmin = !empty($_SESSION['username']);
                         </ul>
                     </li>
 
-                    <li>
-                        <a class="scrollto" href="./#team">Team</a>
+                    <li class="dropdown">
+                        <a href="#">
+                            <span>Team</span>
+                            <i class="bi bi-chevron-down"></i>
+                        </a>
+                        <ul>
+                            <li><a class="scrollto" href="index.php#team">Our Team</a></li>
+                            <li><a href="ourstars.php">Our Proud - Star Students</a></li>
+                        </ul>
                     </li>
 
                     <li>
@@ -264,39 +377,21 @@ $isAdmin = !empty($_SESSION['username']);
                                     </div>
                                 </div>
                                 <div class="col-md-5 d-flex align-items-stretch">
-                                    <div class="info-wrap w-100 p-lg-5 p-4" style="background-color: #2487ce">
+                                    <div class="admin-guidance w-100 p-lg-4 p-4">
+                                        <h3>Important</h3>
 
-                                        <h3 class="mb-4 mt-md-4">Important</h3>
-
-                                        <!-- Upload Warning -->
-                                        <div class="dbox w-100 d-flex align-items-start">
-                                            <div class="icon d-flex align-items-center justify-content-center">
-                                                <span class="fa fa-solid fa-diamond"></span>
-                                            </div>
-
-                                            <div class="text pl-3">
-                                                <p>
-                                                    <span>Upload it Carefully!</span>
-                                                </p>
+                                        <div class="upload-reminder">
+                                            <i class="bi bi-exclamation-triangle-fill" aria-hidden="true"></i>
+                                            <div>
+                                                <strong>Upload it carefully</strong>
+                                                <p>Check the file and category before uploading.</p>
                                             </div>
                                         </div>
 
-                                        <!-- Manage Gallery -->
-                                        <div class="dbox w-100 d-flex align-items-start mt-3">
-                                            <div class="icon d-flex align-items-center justify-content-center">
-                                                <span class="fa fa-picture-o"></span>
-                                            </div>
-
-                                            <div class="text pl-3">
-                                                <p style="margin: 0;">
-                                                    <a href="gallery.php"
-                                                        style="color: white; text-decoration: none; font-weight: 600;">
-                                                        Manage Gallery
-                                                    </a>
-                                                </p>
-                                            </div>
-                                        </div>
-
+                                        <a class="manage-gallery-link" href="gallery.php">
+                                            <span><i class="bi bi-images me-2" aria-hidden="true"></i>Manage Gallery</span>
+                                            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                                        </a>
                                     </div>
                                 </div>
                             </div>
